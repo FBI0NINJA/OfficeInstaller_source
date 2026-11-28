@@ -44,3 +44,6 @@ Icons are vector paths (Material Design Icons, Apache 2.0, plus a hand-drawn boo
 
 ## Status
 Compiles with the .NET 8 SDK (Windows targeting, on Linux). It has NOT been run on Windows, so layout, fonts and icons are unchecked. The profile photo is a crop of the image supplied; replace it. 
+
+## IMG
+<img width="1280" height="1024" alt="image" src="https://github.com/user-attachments/assets/fb5fb767-409b-4067-a913-cf23f7be9fd2" />
